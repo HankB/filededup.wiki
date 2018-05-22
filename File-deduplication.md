@@ -1,4 +1,4 @@
-# Benefit of the MD5 hash.
+# Is the MD5 hash beneficial?
 ## Rationale
 Calculating the MD5 hash seems to keep a processor core at or near 100% utilization during execution of the program. It is possible that the usage of the hash does not benefit execution time. Points to consider include
 * Hash calculation requires reading the entire file.
@@ -69,4 +69,4 @@ It seems evident that the lower resource systems benefited more by using the MD5
 
 ## Conclusion
 
-Making the MD5 hash optional will be merged into the main stream code because eliminating it is not universally beneficial. The flag to control the hash will be modified so the default is to not calculate the hash as that seems to be more beneficial than requiring the hash. When running on low resource systems the hash can be included for the resulting benefit.
+Making the MD5 hash optional will be merged into the main stream code because eliminating it is not universally beneficial. The flag to control the hash will be modified to not calculate the hash by default. That seems to be beneficial in more situations than calculating the hash. When running on low resource systems the hash can be included for the resulting benefit.
